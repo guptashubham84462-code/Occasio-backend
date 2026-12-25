@@ -1,6 +1,6 @@
 # Occasio Backend
 
-Backend service for the **Occasio** event platform, built with **Spring Boot 3.3.5** and **Java 25 (LTS)**. It provides REST APIs for identity and authentication, event publishing and admin approval, organizer credit management, ticket booking, QR ticket/work-pass scanning, work-pay applications, attendance tracking, worker payments, disputes, and email notifications.
+Backend service for the **Occasio** event platform, built with **Spring Boot 3.3.5** and **Java 21. It provides REST APIs for identity and authentication, event publishing and admin approval, organizer credit management, ticket booking, QR ticket/work-pass scanning, work-pay applications, attendance tracking, worker payments, disputes, and email notifications.
 
 > **API Base URL:** `http://localhost:8080/api`  
 > **Health Check:** `http://localhost:8080/api/actuator/health`  
