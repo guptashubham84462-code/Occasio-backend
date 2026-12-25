@@ -1,0 +1,52 @@
+# Build output
+target/
+*.war
+*.ear
+*.class
+
+# Environment variables and local secrets (NEVER commit)
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+application-local.yaml
+src/main/resources/application-local.properties
+src/main/resources/application-local.yml
+src/main/resources/application-local.yaml
+application-secret*.properties
+*.local.properties
+
+# Keys, certificates, and keystores
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+
+# Logs and backups
+*.log
+logs/
+*.bak
+*.backup
+*.tmp
+*.swp
+backup/
+
+# IDE and editor files
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Internal QA audit report (contains local path and security review details)
+OCCASIO_INITIAL_AUDIT.md
